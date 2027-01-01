@@ -9,7 +9,7 @@
 
 | Tuần | Mốc (Milestone) | Nhiệm vụ cụ thể | Sản phẩm bàn giao (Deliverables) | Phụ trách chính |
 |---|---|---|---|---|
-| **Tuần 1** | Khởi tạo dự án | Tạo Git repo, quy ước nhánh (`main`/`dev`/`feat/*`), thống nhất yêu cầu `OS_SCH_03`, quy ước ưu tiên (số nhỏ = cao), giả định và tie-breaking. | Repo Git + `README.md` + `docs/ke-hoach-8-tuan.md` | **TV1** (Chủ trì) + Cả nhóm |
+| **Tuần 1** | Khởi tạo dự án | Tạo Git repo, quy ước nhánh (`main`/`dev`/`feat/*`), thống nhất yêu cầu `OS_SCH_03`, quy ước ưu tiên (số nhỏ = cao), giả định và tie-breaking. | Repo Git + `README.md` + `docs/ke-hoach-8-tuan.md` | **TV1**  |
 | **Tuần 2** | Mô hình & Dữ liệu CSV | Thiết kế cấu trúc `Process`, vẽ sơ đồ mô hình (`.drawio`), cài đặt đọc/ghi CSV, lọc dữ liệu sai và viết unit test dữ liệu. | `src/models.py`, `src/csv_io.py`, `data/*.csv`, `docs/so-do-mo-hinh.drawio` | **TV1** |
 | **Tuần 3** | Lõi Non-preemptive | Cài đặt Priority Non-preemptive, xử lý CPU rảnh (`IDLE`), viết pseudocode, flowchart và trace tay Ready Queue. | `src/non_preemptive.py` + Mục 2 (Non-preemptive) + Q2 | **TV2** |
 | **Tuần 4** | Lõi Preemptive & Stress Test | Cài đặt Preemptive (ngắt, `remaining_time`, `context_switch`), tối ưu Min-Heap Event-Driven, chạy Stress Test `N=100..5000`. | `src/preemptive.py`, `tests/stress_test.py` + Mục 2 (Preemptive) + Q2/Q6 | **TV3** |
