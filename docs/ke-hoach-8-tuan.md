@@ -9,13 +9,13 @@
 
 | Tuần | Mốc (Milestone) | Nhiệm vụ cụ thể | Sản phẩm bàn giao (Deliverables) | Phụ trách chính |
 |---|---|---|---|---|
-| **Tuần 1** | Khởi tạo dự án | Tạo Git repo, quy ước nhánh (`main`/`dev`/`feat/*`), thống nhất yêu cầu `OS_SCH_03`, quy ước ưu tiên (số nhỏ = cao), giả định và tie-breaking. | Repo Git + `README.md` + `docs/ke-hoach-8-tuan.md` | **TV1**  |
-| **Tuần 2** | Mô hình & Dữ liệu CSV | Thiết kế cấu trúc `Process`, vẽ sơ đồ mô hình (`.drawio`), cài đặt đọc/ghi CSV, lọc dữ liệu sai và viết unit test dữ liệu. | `src/models.py`, `src/csv_io.py`, `data/*.csv`, `docs/so-do-mo-hinh.drawio` | **TV1** |
-| **Tuần 3** | Lõi Non-preemptive | Cài đặt Priority Non-preemptive, xử lý CPU rảnh (`IDLE`), viết pseudocode, flowchart và trace tay Ready Queue. | `src/non_preemptive.py` + Mục 2 (Non-preemptive) + Q2 | **TV2** |
-| **Tuần 4** | Lõi Preemptive & Stress Test | Cài đặt Preemptive (ngắt, `remaining_time`, `context_switch`), tối ưu Min-Heap Event-Driven, chạy Stress Test `N=100..5000`. | `src/preemptive.py`, `tests/stress_test.py` + Mục 2 (Preemptive) + Q2/Q6 | **TV3** |
-| **Tuần 5** | Starvation, Aging & Đánh giá | Xây dựng kịch bản Starvation, cài Aging, tính WT/TAT/RT, phân tích độ phức tạp và so sánh 2 biến thể trên cùng dữ liệu. | `src/aging_metrics.py` + Mục 5 + Q5 | **TV4** |
-| **Tuần 6** | Giao diện GUI & Trực quan hóa | Làm GUI, vẽ Gantt Chart, hiển thị Ready Queue từng bước, cập nhật `README.md` hướng dẫn chạy. | `src/gui_visualizer.py`, `main.py`, `README.md` + Mục 3 + Q4 | **TV5** |
-| **Tuần 7** | Kiểm thử toàn diện & Sửa lỗi | Tính tay Expected, chạy test thường/biên/dễ sai, lập Test Report so sánh Expected vs Actual, log bug và xác minh sửa lỗi. | `tests/test_scheduler.py`, Test Report + Bug Log + Mục 4 + Q3 | **TV6** + Cả nhóm |
+| **Tuần 1** | Khởi tạo dự án | Tạo Git repo, quy ước nhánh (`main`/`dev`/`feat/*`), thống nhất yêu cầu `OS_SCH_03`, quy ước ưu tiên (số nhỏ = cao), giả định và tie-breaking. | Repo Git + `README.md` + `docs/ke-hoach-8-tuan.md` | **Thành viên 1**  |
+| **Tuần 2** | Mô hình & Dữ liệu CSV | Thiết kế cấu trúc `Process`, vẽ sơ đồ mô hình (`.drawio`), cài đặt đọc/ghi CSV, lọc dữ liệu sai và viết unit test dữ liệu. | `src/models.py`, `src/csv_io.py`, `data/*.csv`, `docs/so-do-mo-hinh.drawio` | **Thành viên 1** |
+| **Tuần 3** | Lõi Non-preemptive | Cài đặt Priority Non-preemptive, xử lý CPU rảnh (`IDLE`), viết pseudocode, flowchart và trace tay Ready Queue. | `src/non_preemptive.py` + Mục 2 (Non-preemptive) + Q2 | **Thành viên 2** |
+| **Tuần 4** | Lõi Preemptive & Stress Test | Cài đặt Preemptive (ngắt, `remaining_time`, `context_switch`), tối ưu Min-Heap Event-Driven, chạy Stress Test `N=100..5000`. | `src/preemptive.py`, `tests/stress_test.py` + Mục 2 (Preemptive) + Q2/Q6 | **Thành viên 3** |
+| **Tuần 5** | Starvation, Aging & Đánh giá | Xây dựng kịch bản Starvation, cài Aging, tính WT/TAT/RT, phân tích độ phức tạp và so sánh 2 biến thể trên cùng dữ liệu. | `src/aging_metrics.py` + Mục 5 + Q5 | **Thành viên 4** |
+| **Tuần 6** | Giao diện GUI & Trực quan hóa | Làm GUI, vẽ Gantt Chart, hiển thị Ready Queue từng bước, cập nhật `README.md` hướng dẫn chạy. | `src/gui_visualizer.py`, `main.py`, `README.md` + Mục 3 + Q4 | **Thành viên 5** |
+| **Tuần 7** | Kiểm thử toàn diện & Sửa lỗi | Tính tay Expected, chạy test thường/biên/dễ sai, lập Test Report so sánh Expected vs Actual, log bug và xác minh sửa lỗi. | `tests/test_scheduler.py`, Test Report + Bug Log + Mục 4 + Q3 | **Thành viên 6** + Cả nhóm |
 | **Tuần 8** | Tổng hợp báo cáo & Bảo vệ | Ghép báo cáo `.docx`, làm slide, kiểm tra trích dẫn, luyện phản biện Q1–Q6, merge `dev → main` và nộp bài. | Báo cáo `.docx`, Slide `.pptx`, bản phát hành `v1.0` | **TV6** & **TV1** + Cả nhóm |
 
 ## 2. Quy ước quản lý nhánh Git & Pull Request
